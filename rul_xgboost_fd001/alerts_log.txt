@@ -1,0 +1,12 @@
+[2026-03-13 17:36:53] ⚠️ PM Alert
+Motor #034
+RUL: 6 ciklov
+Status: 🔴 KRITIČNO
+[2026-03-13 17:40:44] ⚠️ PM Alert
+Motor #034
+RUL: 6 ciklov
+Status: 🔴 KRITIČNO
+[2026-03-25 17:17:55] ⚠️ PM Alert
+Motor #034
+RUL: 6 ciklov
+Status: 🔴 KRITIČNO
